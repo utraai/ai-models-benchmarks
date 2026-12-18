@@ -1099,9 +1099,9 @@
       "openWeights": true,
       "license": "Open Weights",
       "releasedAt": "2026-12-04",
-      "inputPer1M": 0.06,
-      "outputPer1M": 0.36,
-      "cachedInputPer1M": 0.003,
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.15,
+      "cachedInputPer1M": 0.005,
       "contextWindow": 1048576,
       "maxOutput": 65536,
       "intelligenceIndex": 25,
@@ -1115,7 +1115,7 @@
         "agentic": 67,
         "reasoning": 64,
         "longContext": 67,
-        "value": 89
+        "value": 93
       },
       "bestFor": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
       "strengths": [
