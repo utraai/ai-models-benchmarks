@@ -6,7 +6,7 @@
 
 Auto-updated weekly dataset of frontier and open-weights LLM pricing, context windows, and normalized task benchmarks maintained by [Utraai](https://utraai.com/).
 
-- **Last Updated:** 2026-12-18
+- **Last Updated:** 2026-12-21
 - **Models Tracked:** 36
 - **Interactive Rankings:** [https://utraai.com/rankings/ai-models/](https://utraai.com/rankings/ai-models/)
 - **LLM API Cost Calculator:** [https://utraai.com/tools/llm-cost-calculator/](https://utraai.com/tools/llm-cost-calculator/)
@@ -20,18 +20,18 @@ Auto-updated weekly dataset of frontier and open-weights LLM pricing, context wi
 | 1 | **Claude Fable 5.2** | Anthropic | 98/100 | $8.00 | $40.00 | $16.00 | 1000K | No |
 | 2 | **GPT-6.3 Astra** | OpenAI | 97/100 | $8.00 | $40.00 | $16.00 | 1050K | No |
 | 3 | **Gemini 4 Neon** | Google | 95/100 | $3.00 | $15.00 | $6.00 | 1049K | No |
-| 4 | **GPT-6.2 Astra** | OpenAI | 95/100 | $8.00 | $40.00 | $16.00 | 1050K | No |
-| 5 | **Gemini 4 Carbon** | Google | 93/100 | $4.00 | $20.00 | $8.00 | 1049K | No |
-| 6 | **Claude Opus 5.5** | Anthropic | 92/100 | $4.00 | $20.00 | $8.00 | 1000K | No |
+| 4 | **Gemini Helium** | Google | 91/100 | $1.50 | $7.50 | $3.00 | 1049K | No |
+| 5 | **Claude Opus 5.5** | Anthropic | 91/100 | $4.00 | $20.00 | $8.00 | 1000K | No |
+| 6 | **Gemini 4 Carbon** | Google | 91/100 | $4.00 | $20.00 | $8.00 | 1049K | No |
 | 7 | **GPT-6.2 Sol** | OpenAI | 90/100 | $2.00 | $10.00 | $4.00 | 1050K | No |
-| 8 | **GPT-6 Astra** | OpenAI | 90/100 | $10.00 | $50.00 | $20.00 | 1050K | No |
-| 9 | **GPT-6.1 Sol** | OpenAI | 88/100 | $2.00 | $10.00 | $4.00 | 1050K | No |
-| 10 | **Claude Sonnet 5.5** | Anthropic | 88/100 | $2.00 | $10.00 | $4.00 | 1000K | No |
-| 11 | **Gemini 4 Hydrogen** | Google | 88/100 | $1.50 | $7.50 | $3.00 | 1049K | No |
-| 12 | **GPT-6.1 Terra** | OpenAI | 85/100 | $1.00 | $5.00 | $2.00 | 1050K | No |
-| 13 | **Gemini 4 Argon** | Google | 85/100 | $4.00 | $20.00 | $8.00 | 1049K | No |
-| 14 | **Claude Fable 5.1** | Anthropic | 84/100 | $10.00 | $50.00 | $20.00 | 1000K | No |
-| 15 | **Kimi K3.1 Pro** | Moonshot AI | 81/100 | $0.21 | $8.10 | $2.18 | 1049K | Yes |
+| 8 | **Claude Sonnet 5.5** | Anthropic | 88/100 | $2.00 | $10.00 | $4.00 | 1000K | No |
+| 9 | **Gemini 4 Hydrogen** | Google | 86/100 | $1.50 | $7.50 | $3.00 | 1049K | No |
+| 10 | **GPT-6.1 Terra** | OpenAI | 83/100 | $1.00 | $5.00 | $2.00 | 1050K | No |
+| 11 | **Kimi K3.1 Pro** | Moonshot AI | 79/100 | $0.21 | $8.10 | $2.18 | 1049K | Yes |
+| 12 | **MiniMax M4** | MiniMax | 79/100 | $0.80 | $3.10 | $1.38 | 1049K | No |
+| 13 | **Muse Wonder** | Meta | 76/100 | $4.00 | $20.00 | $8.00 | 1049K | No |
+| 14 | **Qwen4 Max** | Qwen | 75/100 | $1.42 | $4.27 | $2.13 | 1000K | No |
+| 15 | **DeepSeek V4.1 Flash** | DeepSeek | 74/100 | $0.03 | $0.60 | $0.18 | 1049K | Yes |
 
 ## Files in This Repository
 
@@ -44,12 +44,12 @@ Pricing, context windows, and release dates sync automatically from the live Ope
 
 ## Deep-Dive Technical Guides
 
+- [Liquid Neural Networks Shift Edge AI Inference Benchmarks](https://utraai.com/posts/liquid-neural-networks-shift-edge-ai-inference-benchmarks/)
+- [Fine-Tuning Nemotron 3.5 for Fast Agent Handoffs Explained](https://utraai.com/posts/fine-tuning-nemotron-3-5-for-fast-agent-handoffs-explained/)
+- [FP8 vs INT4 Quantization for Production LLM Serving](https://utraai.com/posts/fp8-vs-int4-quantization-llm-serving-fp8-vs-int4-explained/)
+- [Open Weight Vs Managed LLM Total Cost Of Ownership](https://utraai.com/posts/open-weight-vs-managed-llm-total-cost-of-ownership/)
+- [Google Unveils Titanium: Can Frontier AI Stop Zero-Days?](https://utraai.com/posts/google-unveils-titanium-can-frontier-ai-stop-zero-days/)
 - [Frontier Decision Model: Inside Next-Gen AI Explained Simply](https://utraai.com/posts/frontier-decision-model-inside-next-gen-ai-explained-simply/)
-- [Why Cyera Bagged $1B to Secure AI Agents Explained Simply](https://utraai.com/posts/why-cyera-bagged-1b-to-secure-ai-agents-explained-simply/)
-- [State AGs Turn Old Torts into Frontier AI Regulation](https://utraai.com/posts/state-ags-turn-old-torts-into-frontier-ai-regulation/)
-- [LiteRT-LM Shrinks Qwen4-35B to 10 GiB on 16GB Consumer GPUs](https://utraai.com/posts/litert-lm-shrinks-qwen4-35b-to-10-gib-on-16gb-consumer-gpus/)
-- [Qwen3.8-27B Setup Guide: Best Local Stack & VRAM Sizing](https://utraai.com/pillar/qwen-3-8-27b-setup-guide-best-local-stack-vram-sizing/)
-- [How Diffusion Large Language Models Win on Mobile NPUs](https://utraai.com/posts/how-diffusion-large-language-models-win-on-mobile-npus/)
 
 ## License & Attribution
 
