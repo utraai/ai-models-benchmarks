@@ -6,7 +6,7 @@
 
 Auto-updated weekly dataset of frontier and open-weights LLM pricing, context windows, and normalized task benchmarks maintained by [Utraai](https://utraai.com/).
 
-- **Last Updated:** 2026-12-21
+- **Last Updated:** 2026-12-28
 - **Models Tracked:** 36
 - **Interactive Rankings:** [https://utraai.com/rankings/ai-models/](https://utraai.com/rankings/ai-models/)
 - **LLM API Cost Calculator:** [https://utraai.com/tools/llm-cost-calculator/](https://utraai.com/tools/llm-cost-calculator/)
@@ -17,21 +17,21 @@ Auto-updated weekly dataset of frontier and open-weights LLM pricing, context wi
 
 | Rank | Model | Provider | Score | Input $/1M | Output $/1M | Blended $/1M | Context | Open Weights |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | :---: |
-| 1 | **Claude Fable 5.2** | Anthropic | 98/100 | $8.00 | $40.00 | $16.00 | 1000K | No |
-| 2 | **GPT-6.3 Astra** | OpenAI | 97/100 | $8.00 | $40.00 | $16.00 | 1050K | No |
-| 3 | **Gemini 4 Neon** | Google | 95/100 | $3.00 | $15.00 | $6.00 | 1049K | No |
-| 4 | **Gemini Helium** | Google | 91/100 | $1.50 | $7.50 | $3.00 | 1049K | No |
-| 5 | **Claude Opus 5.5** | Anthropic | 91/100 | $4.00 | $20.00 | $8.00 | 1000K | No |
-| 6 | **Gemini 4 Carbon** | Google | 91/100 | $4.00 | $20.00 | $8.00 | 1049K | No |
-| 7 | **GPT-6.2 Sol** | OpenAI | 90/100 | $2.00 | $10.00 | $4.00 | 1050K | No |
-| 8 | **Claude Sonnet 5.5** | Anthropic | 88/100 | $2.00 | $10.00 | $4.00 | 1000K | No |
-| 9 | **Gemini 4 Hydrogen** | Google | 86/100 | $1.50 | $7.50 | $3.00 | 1049K | No |
-| 10 | **GPT-6.1 Terra** | OpenAI | 83/100 | $1.00 | $5.00 | $2.00 | 1050K | No |
-| 11 | **Kimi K3.1 Pro** | Moonshot AI | 79/100 | $0.21 | $8.10 | $2.18 | 1049K | Yes |
-| 12 | **MiniMax M4** | MiniMax | 79/100 | $0.80 | $3.10 | $1.38 | 1049K | No |
-| 13 | **Muse Wonder** | Meta | 76/100 | $4.00 | $20.00 | $8.00 | 1049K | No |
-| 14 | **Qwen4 Max** | Qwen | 75/100 | $1.42 | $4.27 | $2.13 | 1000K | No |
-| 15 | **DeepSeek V4.1 Flash** | DeepSeek | 74/100 | $0.03 | $0.60 | $0.18 | 1049K | Yes |
+| 1 | **Claude Opus 5.6** | Anthropic | 98/100 | $4.00 | $20.00 | $8.00 | 1000K | No |
+| 2 | **Claude Fable 5.2** | Anthropic | 95/100 | $8.00 | $40.00 | $16.00 | 1000K | No |
+| 3 | **GPT-6.3 Astra** | OpenAI | 94/100 | $8.00 | $40.00 | $16.00 | 1050K | No |
+| 4 | **Claude Sonnet 5.6** | Anthropic | 92/100 | $2.00 | $10.00 | $4.00 | 1000K | No |
+| 5 | **Gemini 4 Neon** | Google | 92/100 | $3.00 | $15.00 | $6.00 | 1049K | No |
+| 6 | **Gemini Helium** | Google | 88/100 | $1.50 | $7.50 | $3.00 | 1049K | No |
+| 7 | **Gemini 4 Carbon** | Google | 88/100 | $4.00 | $20.00 | $8.00 | 1049K | No |
+| 8 | **Claude Opus 5.5** | Anthropic | 88/100 | $4.00 | $20.00 | $8.00 | 1000K | No |
+| 9 | **GPT-6.2 Sol** | OpenAI | 88/100 | $2.00 | $10.00 | $4.00 | 1050K | No |
+| 10 | **Claude Sonnet 5.5** | Anthropic | 86/100 | $2.00 | $10.00 | $4.00 | 1000K | No |
+| 11 | **Gemini 4 Hydrogen** | Google | 85/100 | $1.50 | $7.50 | $3.00 | 1049K | No |
+| 12 | **GPT-6.1 Terra** | OpenAI | 81/100 | $1.00 | $5.00 | $2.00 | 1050K | No |
+| 13 | **Kimi K3.2 Flash** | Moonshot AI | 78/100 | $0.30 | $1.20 | $0.52 | 1049K | No |
+| 14 | **Kimi K3.1 Pro** | Moonshot AI | 77/100 | $0.30 | $8.00 | $2.23 | 1049K | Yes |
+| 15 | **MiniMax M4** | MiniMax | 77/100 | $0.80 | $3.10 | $1.38 | 1049K | No |
 
 ## Files in This Repository
 
@@ -44,12 +44,12 @@ Pricing, context windows, and release dates sync automatically from the live Ope
 
 ## Deep-Dive Technical Guides
 
-- [Liquid Neural Networks Shift Edge AI Inference Benchmarks](https://utraai.com/posts/liquid-neural-networks-shift-edge-ai-inference-benchmarks/)
-- [Fine-Tuning Nemotron 3.5 for Fast Agent Handoffs Explained](https://utraai.com/posts/fine-tuning-nemotron-3-5-for-fast-agent-handoffs-explained/)
-- [FP8 vs INT4 Quantization for Production LLM Serving](https://utraai.com/posts/fp8-vs-int4-quantization-llm-serving-fp8-vs-int4-explained/)
-- [Open Weight Vs Managed LLM Total Cost Of Ownership](https://utraai.com/posts/open-weight-vs-managed-llm-total-cost-of-ownership/)
-- [Google Unveils Titanium: Can Frontier AI Stop Zero-Days?](https://utraai.com/posts/google-unveils-titanium-can-frontier-ai-stop-zero-days/)
-- [Frontier Decision Model: Inside Next-Gen AI Explained Simply](https://utraai.com/posts/frontier-decision-model-inside-next-gen-ai-explained-simply/)
+- [Lyria 4 Redefines Generative AI in Music Production](https://utraai.com/posts/lyria-4-redefines-generative-ai-in-music-production/)
+- [Deterministic State Machines AI Agent Orchestration](https://utraai.com/posts/deterministic-state-machines-ai-agent-orchestration/)
+- [Scaling LLM Inference on Budget Hardware with MCAP](https://utraai.com/posts/scaling-llm-inference-on-budget-hardware-with-mcap/)
+- [Scaling Predictive Maintenance with Semi-Supervised Learning](https://utraai.com/posts/scaling-predictive-maintenance-with-semi-supervised-learning/)
+- [Quantile Regression: Beyond the Average: Solving AI](https://utraai.com/posts/beyond-the-average-solving-ai-transparency-with-optimal/)
+- [Fixing Drift in Autoregressive Forecasting with Neural](https://utraai.com/posts/fixing-drift-in-autoregressive-forecasting-with-neural/)
 
 ## License & Attribution
 
