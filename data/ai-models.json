@@ -1,9 +1,43 @@
 {
   "version": "2026.12",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "source": "Live OpenRouter Catalog + Artificial Analysis & Design Arena Benchmarks",
   "methodologyNote": "Pricing, context windows, and release dates sync automatically from the live OpenRouter public catalog. Scores normalize real Artificial Analysis (Intelligence, Engineering, Strategy & Ops, Finance) and Design Arena ELO benchmarks alongside 3:1 blended API cost.",
   "models": [
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "tier": "frontier",
+      "openWeights": false,
+      "license": "Proprietary",
+      "releasedAt": "2026-12-21",
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 0.2,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "intelligenceIndex": 65,
+      "engineeringIndex": 70,
+      "arenaElo": 1524,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "scores": {
+        "overall": 98,
+        "coding": 99,
+        "agentic": 92,
+        "reasoning": 97,
+        "longContext": 98,
+        "value": 82
+      },
+      "bestFor": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the…",
+      "strengths": [
+        "AA Intel 65 · Eng 70",
+        "1M context",
+        "95% cache savings"
+      ],
+      "pricingUrl": "https://openrouter.ai/anthropic/claude-opus-5.6"
+    },
     {
       "id": "anthropic/claude-fable-5.2",
       "name": "Claude Fable 5.2",
@@ -18,21 +52,21 @@
       "contextWindow": 1000000,
       "maxOutput": 128000,
       "intelligenceIndex": 62,
-      "engineeringIndex": 68,
-      "arenaElo": 1466,
+      "engineeringIndex": 69,
+      "arenaElo": 1468,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 98,
-        "coding": 99,
-        "agentic": 93,
-        "reasoning": 96,
-        "longContext": 98,
-        "value": 76
+        "overall": 95,
+        "coding": 98,
+        "agentic": 91,
+        "reasoning": 94,
+        "longContext": 96,
+        "value": 74
       },
       "bestFor": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision.",
       "strengths": [
-        "AA Intel 62 · Eng 68",
+        "AA Intel 62 · Eng 69",
         "1M context",
         "98% cache savings"
       ],
@@ -53,16 +87,16 @@
       "maxOutput": 128000,
       "intelligenceIndex": 61,
       "engineeringIndex": 65,
-      "arenaElo": 1528,
+      "arenaElo": 1561,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 97,
-        "coding": 97,
-        "agentic": 90,
-        "reasoning": 95,
-        "longContext": 98,
-        "value": 75
+        "overall": 94,
+        "coding": 95,
+        "agentic": 89,
+        "reasoning": 92,
+        "longContext": 95,
+        "value": 74
       },
       "bestFor": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
       "strengths": [
@@ -71,6 +105,40 @@
         "95% cache savings"
       ],
       "pricingUrl": "https://openrouter.ai/openai/gpt-6.3-astra"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "tier": "frontier",
+      "openWeights": false,
+      "license": "Proprietary",
+      "releasedAt": "2026-12-21",
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.1,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "intelligenceIndex": 59,
+      "engineeringIndex": 64,
+      "arenaElo": 1470,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "scores": {
+        "overall": 92,
+        "coding": 94,
+        "agentic": 87,
+        "reasoning": 93,
+        "longContext": 94,
+        "value": 84
+      },
+      "bestFor": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5…",
+      "strengths": [
+        "AA Intel 59 · Eng 64",
+        "1M context",
+        "95% cache savings"
+      ],
+      "pricingUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
     },
     {
       "id": "google/gemini-4-neon",
@@ -86,21 +154,21 @@
       "contextWindow": 1048576,
       "maxOutput": 943718,
       "intelligenceIndex": 59,
-      "engineeringIndex": 63,
-      "arenaElo": 1410,
+      "engineeringIndex": 64,
+      "arenaElo": 1405,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 95,
-        "coding": 95,
-        "agentic": 88,
-        "reasoning": 95,
-        "longContext": 96,
-        "value": 82
+        "overall": 92,
+        "coding": 94,
+        "agentic": 85,
+        "reasoning": 92,
+        "longContext": 94,
+        "value": 81
       },
       "bestFor": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work.",
       "strengths": [
-        "AA Intel 59 · Eng 63",
+        "AA Intel 59 · Eng 64",
         "1M context",
         "95% cache savings"
       ],
@@ -110,7 +178,7 @@
       "id": "google/gemini-helium",
       "name": "Gemini Helium",
       "provider": "Google",
-      "tier": "frontier",
+      "tier": "reasoning",
       "openWeights": false,
       "license": "Proprietary",
       "releasedAt": "2026-12-18",
@@ -120,65 +188,31 @@
       "contextWindow": 1048576,
       "maxOutput": 65536,
       "intelligenceIndex": 55,
-      "engineeringIndex": 59,
-      "arenaElo": null,
+      "engineeringIndex": 60,
+      "arenaElo": 1416,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 91,
-        "coding": 91,
-        "agentic": 87,
-        "reasoning": 92,
-        "longContext": 93,
-        "value": 85
+        "overall": 88,
+        "coding": 90,
+        "agentic": 84,
+        "reasoning": 89,
+        "longContext": 91,
+        "value": 84
       },
       "bestFor": "Gemini Helium is Google’s successor to Gemini Hydrogen.",
       "strengths": [
-        "AA Intel 55 · Eng 59",
+        "AA Intel 55 · Eng 60",
         "1M context",
         "95% cache savings"
       ],
       "pricingUrl": "https://openrouter.ai/google/gemini-helium"
     },
     {
-      "id": "anthropic/claude-opus-5.5",
-      "name": "Claude Opus 5.5",
-      "provider": "Anthropic",
-      "tier": "frontier",
-      "openWeights": false,
-      "license": "Proprietary",
-      "releasedAt": "2026-09-22",
-      "inputPer1M": 4,
-      "outputPer1M": 20,
-      "cachedInputPer1M": 0.2,
-      "contextWindow": 1000000,
-      "maxOutput": 128000,
-      "intelligenceIndex": 55,
-      "engineeringIndex": 61,
-      "arenaElo": 1443,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "scores": {
-        "overall": 91,
-        "coding": 93,
-        "agentic": 84,
-        "reasoning": 91,
-        "longContext": 93,
-        "value": 77
-      },
-      "bestFor": "Claude Opus 5.5 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.",
-      "strengths": [
-        "AA Intel 55 · Eng 61",
-        "1M context",
-        "95% cache savings"
-      ],
-      "pricingUrl": "https://openrouter.ai/anthropic/claude-opus-5.5"
-    },
-    {
       "id": "google/gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "provider": "Google",
-      "tier": "frontier",
+      "tier": "reasoning",
       "openWeights": false,
       "license": "Proprietary",
       "releasedAt": "2026-11-10",
@@ -189,16 +223,16 @@
       "maxOutput": 943718,
       "intelligenceIndex": 55,
       "engineeringIndex": 60,
-      "arenaElo": 1391,
+      "arenaElo": 1397,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 91,
-        "coding": 92,
-        "agentic": 83,
-        "reasoning": 91,
-        "longContext": 93,
-        "value": 77
+        "overall": 88,
+        "coding": 90,
+        "agentic": 81,
+        "reasoning": 89,
+        "longContext": 91,
+        "value": 76
       },
       "bestFor": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work.",
       "strengths": [
@@ -209,10 +243,44 @@
       "pricingUrl": "https://openrouter.ai/google/gemini-4-carbon"
     },
     {
+      "id": "anthropic/claude-opus-5.5",
+      "name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "tier": "reasoning",
+      "openWeights": false,
+      "license": "Proprietary",
+      "releasedAt": "2026-09-22",
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 0.2,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "intelligenceIndex": 55,
+      "engineeringIndex": 61,
+      "arenaElo": 1439,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "scores": {
+        "overall": 88,
+        "coding": 91,
+        "agentic": 82,
+        "reasoning": 88,
+        "longContext": 91,
+        "value": 76
+      },
+      "bestFor": "Claude Opus 5.5 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.",
+      "strengths": [
+        "AA Intel 55 · Eng 61",
+        "1M context",
+        "95% cache savings"
+      ],
+      "pricingUrl": "https://openrouter.ai/anthropic/claude-opus-5.5"
+    },
+    {
       "id": "openai/gpt-6.2-sol",
       "name": "GPT-6.2 Sol",
       "provider": "OpenAI",
-      "tier": "frontier",
+      "tier": "reasoning",
       "openWeights": false,
       "license": "Proprietary",
       "releasedAt": "2026-11-17",
@@ -227,12 +295,12 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 90,
-        "coding": 89,
-        "agentic": 83,
-        "reasoning": 89,
-        "longContext": 92,
-        "value": 83
+        "overall": 88,
+        "coding": 87,
+        "agentic": 81,
+        "reasoning": 87,
+        "longContext": 90,
+        "value": 81
       },
       "bestFor": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series.",
       "strengths": [
@@ -257,16 +325,16 @@
       "maxOutput": 128000,
       "intelligenceIndex": 52,
       "engineeringIndex": 55,
-      "arenaElo": 1418,
+      "arenaElo": 1416,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 88,
-        "coding": 87,
-        "agentic": 80,
-        "reasoning": 87,
-        "longContext": 90,
-        "value": 81
+        "overall": 86,
+        "coding": 86,
+        "agentic": 78,
+        "reasoning": 85,
+        "longContext": 88,
+        "value": 80
       },
       "bestFor": "Claude Sonnet 5.5 is Anthropic's Sonnet-class model for well-scoped everyday work, succeeding Claude Sonnet 5 as a direct upgrade.",
       "strengths": [
@@ -289,22 +357,22 @@
       "cachedInputPer1M": 0.075,
       "contextWindow": 1048576,
       "maxOutput": 943718,
-      "intelligenceIndex": 50,
-      "engineeringIndex": 55,
-      "arenaElo": 1374,
+      "intelligenceIndex": 51,
+      "engineeringIndex": 56,
+      "arenaElo": 1360,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 86,
-        "coding": 87,
-        "agentic": 80,
-        "reasoning": 87,
-        "longContext": 89,
-        "value": 83
+        "overall": 85,
+        "coding": 86,
+        "agentic": 79,
+        "reasoning": 85,
+        "longContext": 87,
+        "value": 82
       },
       "bestFor": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding…",
       "strengths": [
-        "AA Intel 50 · Eng 55",
+        "AA Intel 51 · Eng 56",
         "1M context",
         "95% cache savings"
       ],
@@ -324,25 +392,59 @@
       "contextWindow": 1050000,
       "maxOutput": 128000,
       "intelligenceIndex": 47,
-      "engineeringIndex": 49,
+      "engineeringIndex": 50,
       "arenaElo": null,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 83,
+        "overall": 81,
         "coding": 81,
-        "agentic": 76,
-        "reasoning": 83,
-        "longContext": 86,
-        "value": 84
+        "agentic": 75,
+        "reasoning": 81,
+        "longContext": 84,
+        "value": 83
       },
       "bestFor": "GPT-6.1 Terra is the mid-tier model in OpenAI's GPT-6.1 series, priced below GPT-6.1 Sol.",
       "strengths": [
-        "AA Intel 47 · Eng 49",
+        "AA Intel 47 · Eng 50",
         "1.1M context",
         "95% cache savings"
       ],
       "pricingUrl": "https://openrouter.ai/openai/gpt-6.1-terra"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "tier": "economy",
+      "openWeights": false,
+      "license": "Proprietary",
+      "releasedAt": "2026-12-25",
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2,
+      "cachedInputPer1M": 0.006,
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "intelligenceIndex": 44,
+      "engineeringIndex": 47,
+      "arenaElo": null,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "scores": {
+        "overall": 78,
+        "coding": 78,
+        "agentic": 78,
+        "reasoning": 80,
+        "longContext": 82,
+        "value": 91
+      },
+      "bestFor": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+      "strengths": [
+        "AA Intel 44 · Eng 47",
+        "1M context",
+        "98% cache savings"
+      ],
+      "pricingUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -352,23 +454,23 @@
       "openWeights": true,
       "license": "Open Weights",
       "releasedAt": "2026-10-23",
-      "inputPer1M": 0.207,
-      "outputPer1M": 8.1,
-      "cachedInputPer1M": 0.155,
+      "inputPer1M": 0.3,
+      "outputPer1M": 8,
+      "cachedInputPer1M": 0.15,
       "contextWindow": 1048576,
-      "maxOutput": 693000,
+      "maxOutput": 943718,
       "intelligenceIndex": 43,
       "engineeringIndex": 47,
-      "arenaElo": 1400,
+      "arenaElo": 1403,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 79,
-        "coding": 80,
-        "agentic": 76,
-        "reasoning": 81,
-        "longContext": 83,
-        "value": 81
+        "overall": 77,
+        "coding": 78,
+        "agentic": 74,
+        "reasoning": 79,
+        "longContext": 81,
+        "value": 80
       },
       "bestFor": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context…",
       "strengths": [
@@ -392,25 +494,59 @@
       "contextWindow": 1048576,
       "maxOutput": 524288,
       "intelligenceIndex": 43,
-      "engineeringIndex": 46,
+      "engineeringIndex": 47,
       "arenaElo": null,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 79,
+        "overall": 77,
         "coding": 78,
-        "agentic": 78,
-        "reasoning": 81,
-        "longContext": 83,
-        "value": 85
+        "agentic": 76,
+        "reasoning": 79,
+        "longContext": 81,
+        "value": 84
       },
       "bestFor": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters.",
       "strengths": [
-        "AA Intel 43 · Eng 46",
+        "AA Intel 43 · Eng 47",
         "1M context",
         "94% cache savings"
       ],
       "pricingUrl": "https://openrouter.ai/minimax/minimax-m4"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "tier": "open_weights",
+      "openWeights": true,
+      "license": "Open Weights",
+      "releasedAt": "2026-12-14",
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.1,
+      "cachedInputPer1M": 0.018,
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "intelligenceIndex": 40,
+      "engineeringIndex": 42,
+      "arenaElo": 1395,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "scores": {
+        "overall": 74,
+        "coding": 74,
+        "agentic": 74,
+        "reasoning": 75,
+        "longContext": 79,
+        "value": 99
+      },
+      "bestFor": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
+      "strengths": [
+        "AA Intel 40 · Eng 42",
+        "1M context",
+        "Open weights"
+      ],
+      "pricingUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
     },
     {
       "id": "meta/muse-wonder",
@@ -427,16 +563,16 @@
       "maxOutput": 943718,
       "intelligenceIndex": 40,
       "engineeringIndex": 46,
-      "arenaElo": 1444,
+      "arenaElo": 1373,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 76,
-        "coding": 79,
-        "agentic": 71,
-        "reasoning": 78,
-        "longContext": 80,
-        "value": 69
+        "overall": 74,
+        "coding": 77,
+        "agentic": 69,
+        "reasoning": 77,
+        "longContext": 79,
+        "value": 68
       },
       "bestFor": "Muse Wonder is a frontier reasoning model from Meta, designed for complex personal and professional agentic tasks.",
       "strengths": [
@@ -465,12 +601,12 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 75,
-        "coding": 78,
-        "agentic": 77,
-        "reasoning": 79,
-        "longContext": 80,
-        "value": 79
+        "overall": 73,
+        "coding": 76,
+        "agentic": 76,
+        "reasoning": 77,
+        "longContext": 78,
+        "value": 78
       },
       "bestFor": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series.",
       "strengths": [
@@ -481,38 +617,38 @@
       "pricingUrl": "https://openrouter.ai/qwen/qwen4-max"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek V4.1 Flash",
-      "provider": "DeepSeek",
-      "tier": "open_weights",
-      "openWeights": true,
-      "license": "Open Weights",
-      "releasedAt": "2026-12-14",
-      "inputPer1M": 0.034,
-      "outputPer1M": 0.6,
-      "cachedInputPer1M": 0.016,
-      "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "provider": "Subquadratic",
+      "tier": "economy",
+      "openWeights": false,
+      "license": "Proprietary",
+      "releasedAt": "2026-12-21",
+      "inputPer1M": 0.05,
+      "outputPer1M": 0.25,
+      "cachedInputPer1M": 0.005,
+      "contextWindow": 4194304,
+      "maxOutput": 32768,
       "intelligenceIndex": 38,
-      "engineeringIndex": 41,
-      "arenaElo": 1378,
+      "engineeringIndex": 40,
+      "arenaElo": null,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 74,
-        "coding": 74,
-        "agentic": 75,
-        "reasoning": 76,
-        "longContext": 79,
-        "value": 96
+        "overall": 72,
+        "coding": 72,
+        "agentic": 74,
+        "reasoning": 74,
+        "longContext": 77,
+        "value": 98
       },
-      "bestFor": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
+      "bestFor": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic.",
       "strengths": [
-        "AA Intel 38 · Eng 41",
-        "1M context",
-        "Open weights"
+        "AA Intel 38 · Eng 40",
+        "4.2M context",
+        "90% cache savings"
       ],
-      "pricingUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+      "pricingUrl": "https://openrouter.ai/subquadratic/subq-savant-1.5"
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -533,12 +669,12 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 73,
-        "coding": 74,
-        "agentic": 73,
-        "reasoning": 75,
-        "longContext": 78,
-        "value": 97
+        "overall": 71,
+        "coding": 73,
+        "agentic": 71,
+        "reasoning": 74,
+        "longContext": 76,
+        "value": 96
       },
       "bestFor": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember).",
       "strengths": [
@@ -563,16 +699,16 @@
       "maxOutput": 262144,
       "intelligenceIndex": 37,
       "engineeringIndex": 40,
-      "arenaElo": 1395,
+      "arenaElo": 1393,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 73,
-        "coding": 73,
-        "agentic": 76,
-        "reasoning": 76,
-        "longContext": 78,
-        "value": 98
+        "overall": 71,
+        "coding": 72,
+        "agentic": 75,
+        "reasoning": 75,
+        "longContext": 76,
+        "value": 97
       },
       "bestFor": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic…",
       "strengths": [
@@ -581,6 +717,40 @@
         "Open weights"
       ],
       "pricingUrl": "https://openrouter.ai/mistralai/mistral-5-flash"
+    },
+    {
+      "id": "stepfun/step-5",
+      "name": "Step 5",
+      "provider": "StepFun",
+      "tier": "open_weights",
+      "openWeights": true,
+      "license": "Open Weights",
+      "releasedAt": "2026-11-30",
+      "inputPer1M": 1,
+      "outputPer1M": 2.7,
+      "cachedInputPer1M": 0.1,
+      "contextWindow": 1048576,
+      "maxOutput": 64000,
+      "intelligenceIndex": 37,
+      "engineeringIndex": 43,
+      "arenaElo": 1369,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "scores": {
+        "overall": 71,
+        "coding": 74,
+        "agentic": 70,
+        "reasoning": 75,
+        "longContext": 76,
+        "value": 80
+      },
+      "bestFor": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B…",
+      "strengths": [
+        "AA Intel 37 · Eng 43",
+        "1M context",
+        "Open weights"
+      ],
+      "pricingUrl": "https://openrouter.ai/stepfun/step-5"
     },
     {
       "id": "z-ai/glm-5.4",
@@ -597,16 +767,16 @@
       "maxOutput": 943718,
       "intelligenceIndex": 37,
       "engineeringIndex": 43,
-      "arenaElo": 1361,
+      "arenaElo": 1362,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 73,
-        "coding": 75,
-        "agentic": 70,
-        "reasoning": 76,
-        "longContext": 78,
-        "value": 78
+        "overall": 71,
+        "coding": 74,
+        "agentic": 68,
+        "reasoning": 75,
+        "longContext": 76,
+        "value": 77
       },
       "bestFor": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced…",
       "strengths": [
@@ -615,40 +785,6 @@
         "Open weights"
       ],
       "pricingUrl": "https://openrouter.ai/z-ai/glm-5.4"
-    },
-    {
-      "id": "stepfun/step-5",
-      "name": "Step 5",
-      "provider": "StepFun",
-      "tier": "open_weights",
-      "openWeights": true,
-      "license": "Open Weights",
-      "releasedAt": "2026-11-30",
-      "inputPer1M": 1,
-      "outputPer1M": 2.7,
-      "cachedInputPer1M": 0.1,
-      "contextWindow": 1048576,
-      "maxOutput": 64000,
-      "intelligenceIndex": 36,
-      "engineeringIndex": 43,
-      "arenaElo": 1362,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "scores": {
-        "overall": 72,
-        "coding": 75,
-        "agentic": 74,
-        "reasoning": 76,
-        "longContext": 77,
-        "value": 80
-      },
-      "bestFor": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B…",
-      "strengths": [
-        "AA Intel 36 · Eng 43",
-        "1M context",
-        "Open weights"
-      ],
-      "pricingUrl": "https://openrouter.ai/stepfun/step-5"
     },
     {
       "id": "amazon/ergo-1.0",
@@ -669,12 +805,12 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 71,
-        "coding": 72,
-        "agentic": 74,
-        "reasoning": 74,
-        "longContext": 76,
-        "value": 79
+        "overall": 69,
+        "coding": 70,
+        "agentic": 73,
+        "reasoning": 72,
+        "longContext": 75,
+        "value": 78
       },
       "bestFor": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work.",
       "strengths": [
@@ -685,38 +821,38 @@
       "pricingUrl": "https://openrouter.ai/amazon/ergo-1.0"
     },
     {
-      "id": "anthropic/claude-haiku-5.5",
-      "name": "Claude Haiku 5.5",
-      "provider": "Anthropic",
-      "tier": "economy",
-      "openWeights": false,
-      "license": "Proprietary",
-      "releasedAt": "2026-10-07",
-      "inputPer1M": 0.1,
-      "outputPer1M": 0.5,
-      "cachedInputPer1M": 0.01,
-      "contextWindow": 1000000,
-      "maxOutput": 128000,
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral",
+      "tier": "open_weights",
+      "openWeights": true,
+      "license": "Open Weights",
+      "releasedAt": "2026-12-17",
+      "inputPer1M": 0.042,
+      "outputPer1M": 0.12,
+      "cachedInputPer1M": 0.005,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
       "intelligenceIndex": 34,
-      "engineeringIndex": 39,
-      "arenaElo": 1336,
+      "engineeringIndex": 38,
+      "arenaElo": 1356,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 70,
-        "coding": 71,
-        "agentic": 66,
-        "reasoning": 73,
-        "longContext": 75,
-        "value": 93
+        "overall": 68,
+        "coding": 70,
+        "agentic": 72,
+        "reasoning": 72,
+        "longContext": 74,
+        "value": 98
       },
-      "bestFor": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents, and browser use.",
+      "bestFor": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic…",
       "strengths": [
-        "AA Intel 34 · Eng 39",
+        "AA Intel 34 · Eng 38",
         "1M context",
-        "90% cache savings"
+        "Open weights"
       ],
-      "pricingUrl": "https://openrouter.ai/anthropic/claude-haiku-5.5"
+      "pricingUrl": "https://openrouter.ai/mistralai/mistral-5-nano"
     },
     {
       "id": "x-ai/grok-4.7",
@@ -733,58 +869,24 @@
       "maxOutput": 450000,
       "intelligenceIndex": 34,
       "engineeringIndex": 39,
-      "arenaElo": 1321,
+      "arenaElo": 1319,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 70,
-        "coding": 71,
-        "agentic": 73,
-        "reasoning": 76,
-        "longContext": 70,
-        "value": 73
+        "overall": 68,
+        "coding": 70,
+        "agentic": 71,
+        "reasoning": 74,
+        "longContext": 69,
+        "value": 72
       },
       "bestFor": "Grok 4.7 is SpaceXSI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6.",
       "strengths": [
         "AA Intel 34 · Eng 39",
         "500K context",
-        "Arena 1321 ELO"
+        "Arena 1319 ELO"
       ],
       "pricingUrl": "https://openrouter.ai/x-ai/grok-4.7"
-    },
-    {
-      "id": "mistralai/mistral-5-nano",
-      "name": "Mistral 5 Nano",
-      "provider": "Mistral",
-      "tier": "open_weights",
-      "openWeights": true,
-      "license": "Open Weights",
-      "releasedAt": "2026-12-17",
-      "inputPer1M": 0.042,
-      "outputPer1M": 0.12,
-      "cachedInputPer1M": 0.005,
-      "contextWindow": 1048576,
-      "maxOutput": 262144,
-      "intelligenceIndex": 33,
-      "engineeringIndex": 38,
-      "arenaElo": 1373,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "scores": {
-        "overall": 69,
-        "coding": 71,
-        "agentic": 73,
-        "reasoning": 74,
-        "longContext": 75,
-        "value": 98
-      },
-      "bestFor": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic…",
-      "strengths": [
-        "AA Intel 33 · Eng 38",
-        "1M context",
-        "Open weights"
-      ],
-      "pricingUrl": "https://openrouter.ai/mistralai/mistral-5-nano"
     },
     {
       "id": "tencent/hy4",
@@ -805,12 +907,12 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 68,
-        "coding": 70,
-        "agentic": 68,
-        "reasoning": 70,
-        "longContext": 74,
-        "value": 84
+        "overall": 67,
+        "coding": 69,
+        "agentic": 67,
+        "reasoning": 68,
+        "longContext": 73,
+        "value": 83
       },
       "bestFor": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic…",
       "strengths": [
@@ -828,30 +930,65 @@
       "openWeights": true,
       "license": "Open Weights",
       "releasedAt": "2026-12-18",
-      "inputPer1M": 0.3,
+      "inputPer1M": 0.29,
       "outputPer1M": 1.2,
-      "cachedInputPer1M": 0.04,
+      "cachedInputPer1M": 0.039,
       "contextWindow": 1048576,
-      "maxOutput": 943718,
-      "intelligenceIndex": null,
-      "engineeringIndex": null,
-      "arenaElo": null,
+      "maxOutput": 65536,
+      "intelligenceIndex": 31,
+      "engineeringIndex": 36,
+      "arenaElo": 1358,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
         "overall": 66,
-        "coding": 66,
-        "agentic": 63,
-        "reasoning": 66,
+        "coding": 68,
+        "agentic": 68,
+        "reasoning": 69,
         "longContext": 72,
         "value": 84
       },
       "bestFor": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run…",
       "strengths": [
+        "AA Intel 31 · Eng 36",
         "1M context",
         "Open weights"
       ],
       "pricingUrl": "https://openrouter.ai/meta/muse-glimmer-1.5"
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "Ling 3.2 Flash",
+      "provider": "InclusionAI",
+      "tier": "open_weights",
+      "openWeights": true,
+      "license": "Open Weights",
+      "releasedAt": "2026-11-13",
+      "inputPer1M": 0.3,
+      "outputPer1M": 0.9,
+      "cachedInputPer1M": 0.06,
+      "contextWindow": 262144,
+      "maxOutput": 235929,
+      "intelligenceIndex": 30,
+      "engineeringIndex": 34,
+      "arenaElo": null,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "scores": {
+        "overall": 65,
+        "coding": 66,
+        "agentic": 67,
+        "reasoning": 69,
+        "longContext": 62,
+        "value": 85
+      },
+      "bestFor": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200…",
+      "strengths": [
+        "AA Intel 30 · Eng 34",
+        "262K context",
+        "Open weights"
+      ],
+      "pricingUrl": "https://openrouter.ai/inclusionai/ling-3.2-flash"
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
@@ -868,15 +1005,15 @@
       "maxOutput": 921600,
       "intelligenceIndex": 29,
       "engineeringIndex": 33,
-      "arenaElo": 1289,
+      "arenaElo": 1301,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 65,
-        "coding": 66,
-        "agentic": 67,
-        "reasoning": 69,
-        "longContext": 71,
+        "overall": 64,
+        "coding": 65,
+        "agentic": 65,
+        "reasoning": 68,
+        "longContext": 70,
         "value": 84
       },
       "bestFor": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities,…",
@@ -886,40 +1023,6 @@
         "Open weights"
       ],
       "pricingUrl": "https://openrouter.ai/baidu/ernie-5.5-flash-preview"
-    },
-    {
-      "id": "inclusionai/ling-3.2-flash",
-      "name": "Ling 3.2 Flash",
-      "provider": "InclusionAI",
-      "tier": "open_weights",
-      "openWeights": true,
-      "license": "Open Weights",
-      "releasedAt": "2026-11-13",
-      "inputPer1M": 0.3,
-      "outputPer1M": 0.9,
-      "cachedInputPer1M": 0.06,
-      "contextWindow": 262144,
-      "maxOutput": 235929,
-      "intelligenceIndex": 29,
-      "engineeringIndex": 34,
-      "arenaElo": null,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "scores": {
-        "overall": 65,
-        "coding": 67,
-        "agentic": 68,
-        "reasoning": 70,
-        "longContext": 62,
-        "value": 85
-      },
-      "bestFor": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200…",
-      "strengths": [
-        "AA Intel 29 · Eng 34",
-        "262K context",
-        "Open weights"
-      ],
-      "pricingUrl": "https://openrouter.ai/inclusionai/ling-3.2-flash"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -936,16 +1039,16 @@
       "maxOutput": 943718,
       "intelligenceIndex": 28,
       "engineeringIndex": 36,
-      "arenaElo": 1433,
+      "arenaElo": 1434,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 64,
-        "coding": 69,
-        "agentic": 63,
-        "reasoning": 69,
-        "longContext": 70,
-        "value": 89
+        "overall": 63,
+        "coding": 68,
+        "agentic": 62,
+        "reasoning": 68,
+        "longContext": 69,
+        "value": 88
       },
       "bestFor": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of…",
       "strengths": [
@@ -963,9 +1066,9 @@
       "openWeights": true,
       "license": "Open Weights",
       "releasedAt": "2026-12-04",
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.15,
-      "cachedInputPer1M": 0.005,
+      "inputPer1M": 0.06,
+      "outputPer1M": 0.36,
+      "cachedInputPer1M": 0.003,
       "contextWindow": 1048576,
       "maxOutput": 65536,
       "intelligenceIndex": 24,
@@ -974,12 +1077,12 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 60,
-        "coding": 64,
-        "agentic": 64,
-        "reasoning": 65,
-        "longContext": 67,
-        "value": 94
+        "overall": 59,
+        "coding": 63,
+        "agentic": 63,
+        "reasoning": 64,
+        "longContext": 66,
+        "value": 89
       },
       "bestFor": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
       "strengths": [
@@ -988,74 +1091,6 @@
         "Open weights"
       ],
       "pricingUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b"
-    },
-    {
-      "id": "openai/gpt-6-luna",
-      "name": "GPT-6 Luna",
-      "provider": "OpenAI",
-      "tier": "economy",
-      "openWeights": false,
-      "license": "Proprietary",
-      "releasedAt": "2026-09-22",
-      "inputPer1M": 0.1,
-      "outputPer1M": 0.5,
-      "cachedInputPer1M": 0.01,
-      "contextWindow": 1050000,
-      "maxOutput": 128000,
-      "intelligenceIndex": 24,
-      "engineeringIndex": 29,
-      "arenaElo": null,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "scores": {
-        "overall": 60,
-        "coding": 62,
-        "agentic": 64,
-        "reasoning": 63,
-        "longContext": 67,
-        "value": 87
-      },
-      "bestFor": "GPT-6 Luna is the fast, cost-efficient model in OpenAI's GPT-6 series, positioned below GPT-6 Sol.",
-      "strengths": [
-        "AA Intel 24 · Eng 29",
-        "1.1M context",
-        "90% cache savings"
-      ],
-      "pricingUrl": "https://openrouter.ai/openai/gpt-6-luna"
-    },
-    {
-      "id": "mistralai/mistral-large-4-0",
-      "name": "Mistral Large 4",
-      "provider": "Mistral",
-      "tier": "open_weights",
-      "openWeights": true,
-      "license": "Open Weights",
-      "releasedAt": "2026-10-06",
-      "inputPer1M": 0.7,
-      "outputPer1M": 2.1,
-      "cachedInputPer1M": 0.07,
-      "contextWindow": 1048576,
-      "maxOutput": 262144,
-      "intelligenceIndex": 24,
-      "engineeringIndex": 31,
-      "arenaElo": 1341,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "scores": {
-        "overall": 60,
-        "coding": 64,
-        "agentic": 66,
-        "reasoning": 65,
-        "longContext": 67,
-        "value": 76
-      },
-      "bestFor": "Mistral Large 4 is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads.",
-      "strengths": [
-        "AA Intel 24 · Eng 31",
-        "1M context",
-        "Open weights"
-      ],
-      "pricingUrl": "https://openrouter.ai/mistralai/mistral-large-4-0"
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -1072,16 +1107,16 @@
       "maxOutput": 131072,
       "intelligenceIndex": 23,
       "engineeringIndex": 29,
-      "arenaElo": 1227,
+      "arenaElo": 1231,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 59,
-        "coding": 61,
-        "agentic": 66,
-        "reasoning": 65,
+        "overall": 58,
+        "coding": 60,
+        "agentic": 64,
+        "reasoning": 64,
         "longContext": 61,
-        "value": 93
+        "value": 92
       },
       "bestFor": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active…",
       "strengths": [
@@ -1099,23 +1134,23 @@
       "openWeights": true,
       "license": "Open Weights",
       "releasedAt": "2026-11-16",
-      "inputPer1M": 0.07,
-      "outputPer1M": 0.281,
-      "cachedInputPer1M": 0.003,
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.141,
+      "cachedInputPer1M": 0.0015,
       "contextWindow": 1048576,
-      "maxOutput": 65536,
+      "maxOutput": 471859,
       "intelligenceIndex": 22,
       "engineeringIndex": 27,
-      "arenaElo": 1274,
+      "arenaElo": 1275,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 58,
-        "coding": 60,
-        "agentic": 63,
-        "reasoning": 61,
-        "longContext": 66,
-        "value": 89
+        "overall": 57,
+        "coding": 59,
+        "agentic": 62,
+        "reasoning": 60,
+        "longContext": 65,
+        "value": 91
       },
       "bestFor": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's…",
       "strengths": [
@@ -1144,11 +1179,11 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 55,
-        "coding": 59,
-        "agentic": 60,
-        "reasoning": 60,
-        "longContext": 63,
+        "overall": 54,
+        "coding": 58,
+        "agentic": 59,
+        "reasoning": 59,
+        "longContext": 62,
         "value": 91
       },
       "bestFor": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE).",
@@ -1174,15 +1209,15 @@
       "maxOutput": 131072,
       "intelligenceIndex": 15,
       "engineeringIndex": 23,
-      "arenaElo": 1268,
+      "arenaElo": 1214,
       "supportsTools": true,
       "supportsReasoning": true,
       "scores": {
-        "overall": 51,
+        "overall": 50,
         "coding": 55,
-        "agentic": 55,
-        "reasoning": 56,
-        "longContext": 60,
+        "agentic": 54,
+        "reasoning": 55,
+        "longContext": 59,
         "value": 82
       },
       "bestFor": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.",
@@ -1192,40 +1227,6 @@
         "Open weights"
       ],
       "pricingUrl": "https://openrouter.ai/reflection/beam-1.0-501b-a23b"
-    },
-    {
-      "id": "nvidia/nemotron-3.5-super-vl",
-      "name": "Nemotron 3.5 Super VL",
-      "provider": "NVIDIA",
-      "tier": "open_weights",
-      "openWeights": true,
-      "license": "Open Weights",
-      "releasedAt": "2026-10-15",
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.47,
-      "cachedInputPer1M": 0.02,
-      "contextWindow": 1048576,
-      "maxOutput": 943718,
-      "intelligenceIndex": 13,
-      "engineeringIndex": 22,
-      "arenaElo": 1186,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "scores": {
-        "overall": 49,
-        "coding": 54,
-        "agentic": 48,
-        "reasoning": 54,
-        "longContext": 58,
-        "value": 80
-      },
-      "bestFor": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total.",
-      "strengths": [
-        "AA Intel 13 · Eng 22",
-        "1M context",
-        "Open weights"
-      ],
-      "pricingUrl": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl"
     }
   ]
 }
